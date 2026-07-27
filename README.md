@@ -244,7 +244,7 @@ WebGL
 <img
 src="https://i.postimg.cc/7YZJXWTy/Screenshot-2026-07-27-193523.png"
 alt="AR Hand Gesture Web"
-width="90%"
+width="98%"
 style="border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.4);"/>
 
 </a>
