@@ -43,6 +43,14 @@ This project is a next-generation **browser-based AR interaction platform** that
 | 🚀 **requestAnimationFrame** | Ultra-smooth 60FPS rendering loop |
 | 💻 **Modern JavaScript (ES6+)** | Fast and efficient application logic |
 
+<p align="center">
+
+<a href="https://hand-animation-fahad.netlify.app/" target="_blank">
+<img src="https://img.shields.io/badge/⚡%20TRY%20THE%20AR%20DEMO-LIVE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</p>
+
 ---
 
 ## ✨ Experience
