@@ -16,9 +16,6 @@
 <img src="https://skillicons.dev/icons?i=threejs"/>
 
 </div> 
----
-
-**Real-Time Hand Tracking + Interactive 3D AR Effects**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4facfe,100:00f2fe&height=3"/>
 
@@ -139,7 +136,7 @@ Fade Away Effects
 
 # 🌟 Project Highlights
 
-```
+
 ✔ AI Powered Hand Tracking
 
 ✔ Interactive Augmented Reality
@@ -171,23 +168,7 @@ Fade Away Effects
 ✔ Interactive Modal
 
 ✔ Social Integration
-```
 
----
-
-# 📁 Project Structure
-
-```
-AR-HAND-GESTURE/
-
-│
-
-├── index.html
-
-└── README.md
-```
-
----
 
 # 🎯 Gesture Controls
 
@@ -202,7 +183,7 @@ AR-HAND-GESTURE/
 
 # 🎨 UI Design
 
-```
+
 Glassmorphism
 
 Soft Shadows
@@ -220,13 +201,13 @@ Responsive Layout
 Smooth Motion
 
 Elegant Typography
-```
+
 
 ---
 
 # ⚙️ Libraries Used
 
-```
+
 Three.js
 
 MediaPipe Hands
@@ -242,43 +223,32 @@ CSS Glass Effects
 Canvas API
 
 WebGL
-```
+
 
 ---
 
-# 💻 Installation
+# 🌌 Live Preview
 
-```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
-```
+<div align="center">
 
-```bash
-cd REPOSITORY
-```
+<a href="https://i.postimg.cc/7YZJXWTy/Screenshot-2026-07-27-193523.png">
 
-Open
+<img
+src="https://i.postimg.cc/7YZJXWTy/Screenshot-2026-07-27-193523.png"
+alt="AR Hand Gesture Web"
+width="90%"
+style="border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.4);"/>
 
-```
-index.html
-```
+</a>
 
-Enjoy 🚀
+<br><br>
 
----
+<img src="https://img.shields.io/badge/Three.js-3D-black?style=for-the-badge&logo=three.js"/>
+<img src="https://img.shields.io/badge/MediaPipe-Hands-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WebGL-GPU%20Accelerated-blueviolet?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Glassmorphism-Premium-8A2BE2?style=for-the-badge"/>
 
-# 📷 Screenshots
-
-> Replace these with your own screenshots.
-
-```
-📸 Screenshot 1
-
-📸 Screenshot 2
-
-📸 Screenshot 3
-
-📸 Screenshot 4
-```
+</div>
 
 ---
 
@@ -296,7 +266,6 @@ Enjoy 🚀
 
 # 🔥 Performance
 
-```
 ⚡ Fast Loading
 
 ⚡ Optimized Rendering
@@ -308,9 +277,9 @@ Enjoy 🚀
 ⚡ Smooth 60FPS
 
 ⚡ Lightweight
-```
 
----
+
+
 
 # 📱 Responsive
 
@@ -369,3 +338,10 @@ modification, or use of this code is strictly prohibited.
 **Legal action will be taken against violators.**
 
 [Contact for Licensing](https://www.instagram.com/mdfahadhossain006)
+
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0F2027,50:203A43,100:2C5364"/>
+
+</p>
